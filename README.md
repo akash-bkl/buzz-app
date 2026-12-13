@@ -23,9 +23,12 @@ Open the **[latest release](https://github.com/akash-bkl/buzz-app/releases/lates
 
 ## Installing
 
-1. Open the downloaded file. Android asks you to allow installs from your browser or Files app: allow it once.
-2. Open Buzz. A short walkthrough sets everything up and pairs your strap.
-3. If Android won't let you turn on **Notification access**, open *Settings, Apps, Buzz*, tap the three dots at the top right, choose **Allow restricted settings**, then try again. Android does this for apps installed outside the Play Store.
+1. **Open the downloaded file.** Android asks you to allow installs from your browser or Files app: allow it once.
+2. **If Google Play Protect blocks it** (for example "App blocked to protect your device" or "Unsafe app blocked"), this is because Buzz isn't from the Play Store and asks to read notifications and handle calls, which it needs to buzz your strap.
+   - First try the warning's own option: tap **More details**, then **Install anyway**.
+   - If there's no such option, pause Play Protect just for the install: open the **Play Store**, tap your profile picture, then **Play Protect**, the gear icon at the top right, and turn off **Scan apps with Play Protect**. Install Buzz, then **turn it back on** straight away. Buzz keeps working with it on.
+3. **Open Buzz.** A short walkthrough sets everything up and pairs your strap.
+4. **If Android won't let you turn on Notification access**, open *Settings, Apps, Buzz*, tap the three dots at the top right, choose **Allow restricted settings**, then try again. Android does this for apps installed outside the Play Store.
 
 Buzz updates itself: when a new version is out, a pill appears at the top of the app. Tap it to see what's new and update.
 
