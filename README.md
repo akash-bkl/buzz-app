@@ -30,6 +30,13 @@ Open the **[latest release](https://github.com/akash-bkl/buzz-app/releases/lates
 3. **Open Buzz.** A short walkthrough sets everything up and pairs your strap.
 4. **If Android won't let you turn on Notification access**, open *Settings, Apps, Buzz*, tap the three dots at the top right, choose **Allow restricted settings**, then try again. Android does this for apps installed outside the Play Store.
 
+## If it says "App not installed"
+
+- **Your phone needs Android 12 or newer.** Check in *Settings, About phone, Android version*.
+- **Download it again.** A download that stopped halfway can't be installed.
+- **Free up some space** if your phone is nearly full.
+- **Remove any older copy of Buzz first**, including one in *Dual apps*, *Private space* or a work profile, then install again.
+
 Buzz updates itself: when a new version is out, a pill appears at the top of the app. Tap it to see what's new and update.
 
 ---
